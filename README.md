@@ -8,7 +8,14 @@
   </a>
 </div>
 
-我是 Duang777，希望和大家一起进步。
+> A complex system that works is invariably found to have evolved from a simple system that worked.
+> <br>— John Gall, *Systemantics* (1975)
+
+我是 Duang，在做 Agent 和开发者工具。
+<br>I build agents and developer tools.
+
+现在 Now：Z.ai 实习 intern
+<br>曾经 Before：字节跳动 ByteDance · Lexmount AI
 
 <a href="https://duang-landing.pages.dev"><img src="assets/link-landing.svg" width="16" height="16" alt="" valign="middle" /> Landing</a>
 &nbsp;·&nbsp;
