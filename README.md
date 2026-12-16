@@ -17,6 +17,9 @@
 现在在 Z.ai 实习，之前在字节跳动和 Lexmount AI。
 <br>Intern at Z.ai. Previously at ByteDance and Lexmount AI.
 
+最近在学 Linux，笔记写在 <a href="https://duangblog.pages.dev/posts/linux-column/">博客</a>。
+<br>Currently learning Linux. Notes on <a href="https://duangblog.pages.dev/posts/linux-column/">my blog</a>.
+
 <a href="https://duang-landing.pages.dev"><img src="assets/link-landing.svg" width="16" height="16" alt="" valign="middle" /> Landing</a>
 &nbsp;·&nbsp;
 <a href="https://duangblog.pages.dev"><img src="assets/link-blog.svg" width="16" height="16" alt="" valign="middle" /> Blog</a>
