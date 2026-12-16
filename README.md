@@ -14,8 +14,8 @@
 我是 Duang，在做 Agent 和开发者工具。
 <br>I build agents and developer tools.
 
-现在 Now：Z.ai 实习 intern
-<br>曾经 Before：字节跳动 ByteDance · Lexmount AI
+现在在 Z.ai 实习，之前在字节跳动和 Lexmount AI。
+<br>Intern at Z.ai. Previously at ByteDance and Lexmount AI.
 
 <a href="https://duang-landing.pages.dev"><img src="assets/link-landing.svg" width="16" height="16" alt="" valign="middle" /> Landing</a>
 &nbsp;·&nbsp;
